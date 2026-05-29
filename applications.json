@@ -1,0 +1,28 @@
+[
+  {
+    "id": 1,
+    "submitted_at": "2026-05-17 08:15 UTC",
+    "name": "Shivam Tiwari",
+    "email": "st2040627@gmail.com",
+    "phone": "9014858753",
+    "role": "ML Engineer",
+    "experience": "0-1 years",
+    "portfolio": "",
+    "cover_letter": "To develop  my skills and known more about technology",
+    "availability": "Full-Time",
+    "status": "Pending Review"
+  },
+  {
+    "id": 2,
+    "submitted_at": "2026-05-18 05:40 UTC",
+    "name": "Cheran",
+    "email": "cherantejreddy@klh.edu.in",
+    "phone": "9347191477",
+    "role": "Support Agent",
+    "experience": "0-1 years",
+    "portfolio": "",
+    "cover_letter": "i wan to join as a support agent",
+    "availability": "Full-Time",
+    "status": "Pending Review"
+  }
+]

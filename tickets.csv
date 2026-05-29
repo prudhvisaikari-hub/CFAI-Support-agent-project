@@ -1,0 +1,25 @@
+text,category,priority
+"My password is not working, I cannot login to my account",Account,High
+"How do I reset my password?",Account,Medium
+"I forgot my username",Account,Medium
+"The application crashes when I click submit",Technical,High
+"Getting error 404 on the homepage",Technical,High
+"Page loads very slowly",Technical,Medium
+"How do I upgrade my subscription?",Billing,Low
+"I was charged twice this month",Billing,High
+"Need invoice for last month",Billing,Low
+"Can you add a new feature for exporting data?",Feature Request,Low
+"Would like dark mode option",Feature Request,Low
+"The search function is not working properly",Technical,Medium
+"Cannot access my account settings",Account,Medium
+"How do I cancel my subscription?",Billing,Medium
+"App keeps logging me out",Technical,High
+"Need help setting up two-factor authentication",Account,Low
+"Payment failed but money was deducted",Billing,High
+"Can we integrate with third-party tools?",Feature Request,Low
+"Dashboard is not displaying correct data",Technical,High
+"How do I change my email address?",Account,Low
+"My Wife is pregnant and we need to update our insurance information",Medical,High
+"Requesting information on maternity benefits",Medical,Medium   
+"Need to update medical records for newborn",Medical,Low
+"The patient has been waiting for over 2 weeks for a follow-up appointment",Medical,High

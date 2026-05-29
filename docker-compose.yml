@@ -1,0 +1,21 @@
+version: '3.8'
+
+services:
+  ticket-classifier:
+    build: .
+    container_name: ai-ticket-routing
+    ports:
+      - "8000:8000"
+    volumes:
+      - ./tickets.db:/app/tickets.db
+      - ./logs:/app/logs
+    environment:
+      - PYTHONUNBUFFERED=1
+      - LOG_LEVEL=INFO
+    restart: unless-stopped
+    healthcheck:
+      test: ["CMD", "curl", "-f", "http://localhost:8000/metrics"]
+      interval: 30s
+      timeout: 10s
+      retries: 3
+      start_period: 40s
